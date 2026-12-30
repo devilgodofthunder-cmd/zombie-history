@@ -278,28 +278,26 @@ h1, h2, h3, .logo {
   z-index: 2;
 }
 
-/* CONTENEDORES DE IMÁGENES */
+/* IMÁGENES */
 .img-box {
   border: 3px solid #111;
   border-radius: 12px;
-  height: 200px;
+  height: 220px;
   overflow: hidden;
   margin-bottom: 1rem;
-  background: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background: #E9ECEF;
 }
 
 .img-box img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
 }
 
 .img-box.short-img { height: 280px; }
-.img-box.hero-img { height: 220px; }
-.img-box.vikings-img { height: 260px; border-color: var(--green); }
+.img-box.hero-img { height: 240px; }
+.img-box.vikings-img { height: 280px; border-color: var(--green); }
 
 .card h3 {
   font-size: 1.6rem;
@@ -340,7 +338,7 @@ h1, h2, h3, .logo {
   z-index: 10;
 }
 
-/* PORTA LÁPICES CRÁNEO ZOMBIE */
+/* ARTESANÍAS DE ARCILLA */
 .featured-craft {
   max-width: 1200px;
   margin: 3rem auto 0 auto;
@@ -350,7 +348,7 @@ h1, h2, h3, .logo {
   border-radius: 20px;
   padding: 1.8rem;
   display: grid;
-  grid-template-columns: 260px 1fr;
+  grid-template-columns: 280px 1fr;
   gap: 2rem;
   align-items: center;
 }
@@ -358,7 +356,7 @@ h1, h2, h3, .logo {
 .craft-img-box {
   border: 3px solid #111;
   border-radius: 14px;
-  height: 240px;
+  height: 260px;
   overflow: hidden;
   background: var(--yellow);
 }
@@ -367,6 +365,7 @@ h1, h2, h3, .logo {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
 }
 
 .craft-info h3 {
