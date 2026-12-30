@@ -1,1 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Horda Zombie | Muñecos Únicos & Merch</title>
+  <!-- Fuentes divertidas y caricaturescas de Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
+  <!-- 1. HEADER / NAVEGACIÓN -->
+  <header class="navbar">
+    <div class="logo">🧟 LA HORDA</div>
+    <nav class="nav-links">
+      <a href="#inicio">Inicio</a>
+      <a href="#la-plaga">La Plaga</a>
+      <a href="#merch">Playeras & Merch</a>
+      <a href="#youtube">Historias</a>
+      <a href="#vikings-hex">Vikings Hex</a>
+    </nav>
+    <button class="cart-btn" id="openCartBtn">🛒 <span id="cartCount">0</span></button>
+  </header>
+
+  <!-- 2. INICIO (HERO) -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <span class="badge-top">🔥 COLECCIONABLES 1 DE 1</span>
+      <h1>CADA ZOMBIE TIENE UNA HISTORIA...<br><span class="highlight">Y SOLO EXISTE UNO</span></h1>
+      <p>Muñecos artesanales de estambre irrepetibles, mini historias de cómo se infectaron y un universo colorido para sobrevivir riendo.</p>
+      <div class="hero-buttons">
+        <a href="#la-plaga" class="btn btn-primary">Ver la Horda</a>
+        <a href="#youtube" class="btn btn-secondary">Ver Historias en YouTube</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="tag-new">ÚLTIMO INFECTADO</div>
+      <div class="placeholder-img hero-img">📸 Foto del Muñeco #001</div>
+      <h3>"Chucho el Taquero"</h3>
+      <p>Mordido por un taco de dudosa procedencia a las 3:00 AM.</p>
+      <a href="https://youtube.com" target="_blank" class="btn-small">▶ Ver su historia</a>
+    </div>
+  </section>
+
+  <!-- 3. LA PLAGA / LA HORDA (ARTESANALES) -->
+  <section id="la-plaga" class="section">
+    <div class="section-header">
+      <h2>☣️ LA PLAGA (ARTESANALES)</h2>
+      <p>Hechos a mano en estambre. Si alguien se lo lleva, no habrá otro igual jamás.</p>
+    </div>
+
+    <!-- Pestañas para dividir muñecos completos y decapitaditos -->
+    <div class="tabs">
+      <button class="tab-btn active" onclick="openTab(event, 'zombies-tab')">🧟 Zombies Completos</button>
+      <button class="tab-btn" onclick="openTab(event, 'decapitaditos-tab')">🪓 Los Decapitaditos (Shorts)</button>
+    </div>
+
+    <!-- SUBSECCIÓN A: MUÑECOS COMPLETOS -->
+    <div id="zombies-tab" class="tab-content active">
+      <div class="grid">
+        <!-- Tarjeta 1: Disponible -->
+        <article class="card zombie-card">
+          <span class="unique-badge">ÚNICO 1/1</span>
+          <div class="placeholder-img">Foto Muñeco #01</div>
+          <h3>Doña Pelos Infectada</h3>
+          <p class="lore">Causa: Demasiado café recalentado y un rayo gamma.</p>
+          <div class="price">$450 MXN</div>
+          <div class="card-actions">
+            <button class="btn btn-primary btn-block" onclick="addToCart('Doña Pelos Infectada', 450)">¡Adoptar!</button>
+            <a href="https://youtube.com" target="_blank" class="btn btn-yt btn-block">▶ Ver Historia</a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2: Disponible -->
+        <article class="card zombie-card">
+          <span class="unique-badge">ÚNICO 1/1</span>
+          <div class="placeholder-img">Foto Muñeco #02</div>
+          <h3>El Godínez Sin Descanso</h3>
+          <p class="lore">Causa: Una junta que pudo ser un correo.</p>
+          <div class="price">$450 MXN</div>
+          <div class="card-actions">
+            <button class="btn btn-primary btn-block" onclick="addToCart('El Godínez Sin Descanso', 450)">¡Adoptar!</button>
+            <a href="https://youtube.com" target="_blank" class="btn btn-yt btn-block">▶ Ver Historia</a>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3: Ejemplo VENDIDO (FOMO) -->
+        <article class="card zombie-card sold-out">
+          <span class="sold-stamp">ADOPTADO</span>
+          <div class="placeholder-img">Foto Muñeco #03</div>
+          <h3>Beto el Metalero</h3>
+          <p class="lore">Causa: Se quedó dormido en un mosh pit radiactivo.</p>
+          <div class="price">$450 MXN</div>
+          <div class="card-actions">
+            <button class="btn btn-disabled btn-block" disabled>Ya tiene dueño</button>
+            <a href="https://youtube.com" target="_blank" class="btn btn-yt btn-block">▶ Ver Historia</a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- SUBSECCIÓN B: LOS DECAPITADITOS -->
+    <div id="decapitaditos-tab" class="tab-content">
+      <div class="grid shorts-grid">
+        <article class="card short-card">
+          <span class="unique-badge">SHORT #01</span>
+          <div class="placeholder-img short-img">Vertical 9:16<br>Decapitadito 1</div>
+          <h3>Pepe "El Distraído"</h3>
+          <p class="lore">Murió viendo el celular mientras cruzaba la zona zombie.</p>
+          <div class="price">$180 MXN</div>
+          <div class="card-actions">
+            <button class="btn btn-primary btn-block" onclick="addToCart('Decapitadito: Pepe', 180)">Comprar</button>
+            <a href="https://youtube.com/shorts" target="_blank" class="btn btn-yt btn-block">▶ Ver Short</a>
+          </div>
+        </article>
+
+        <article class="card short-card">
+          <span class="unique-badge">SHORT #02</span>
+          <div class="placeholder-img short-img">Vertical 9:16<br>Decapitadito 2</div>
+          <h3>Lalo "El Curioso"</h3>
+          <p class="lore">Abrió la puerta que decía: "NO ABRIR, HAY ZOMBIES".</p>
+          <div class="price">$180 MXN</div>
+          <div class="card-actions">
+            <button class="btn btn-primary btn-block" onclick="addToCart('Decapitadito: Lalo', 180)">Comprar</button>
+            <a href="https://youtube.com/shorts" target="_blank" class="btn btn-yt btn-block">▶ Ver Short</a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- SUBSECCIÓN C: ZOMBIE PERSONALIZADO -->
+    <div class="custom-zombie-banner">
+      <div>
+        <h2>🎨 ¿QUIERES UN ZOMBIE PERSONALIZADO?</h2>
+        <p>Creamos <strong>tu propio muñeco de estambre único en el mundo</strong> y escribimos/animamos tu <strong>historia exclusiva de cómo te convertiste en zombie</strong>.</p>
+      </div>
+      <a href="https://wa.me/525667462837?text=Hola!%20Quiero%20cotizar%20un%20zombie%20personalizado%20con%20su%20historia%20unica" target="_blank" class="btn btn-dark">¡Quiero el mío!</a>
+    </div>
+  </section>
+
+  <!-- 4. PLAYERAS Y ACCESORIOS (DROPSHIPPING / MERCH) -->
+  <section id="merch" class="section bg-yellow">
+    <div class="section-header">
+      <h2>👕 PLAYERAS & ACCESORIOS</h2>
+      <p>Equipo oficial para sobrevivir al apocalipsis con estilo. Stock ilimitado.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="placeholder-img">Foto Playera</div>
+        <h3>Playera "Sobreviví a la Horda"</h3>
+        <p class="lore">Algodón suave, estampado colorido.</p>
+        <div class="price">$320 MXN</div>
+        <button class="btn btn-primary btn-block" onclick="addToCart('Playera Sobreviví a la Horda', 320)">Agregar al carrito</button>
+      </article>
+
+      <article class="card">
+        <div class="placeholder-img">Foto Taza</div>
+        <h3>Taza "Café para Revivir"</h3>
+        <p class="lore">Cerámica 11 oz, ideal para zombies mañaneros.</p>
+        <div class="price">$190 MXN</div>
+        <button class="btn btn-primary btn-block" onclick="addToCart('Taza Café para Revivir', 190)">Agregar al carrito</button>
+      </article>
+
+      <article class="card">
+        <div class="placeholder-img">Foto Termo</div>
+        <h3>Termo Térmico "Zona Segura"</h3>
+        <p class="lore">Mantiene tu bebida fría mientras corres.</p>
+        <div class="price">$290 MXN</div>
+        <button class="btn btn-primary btn-block" onclick="addToCart('Termo Zona Segura', 290)">Agregar al carrito</button>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5. CANAL DE YOUTUBE -->
+  <section id="youtube" class="section bg-purple">
+    <div class="section-header text-white">
+      <h2>📺 CONOCE TODAS LAS HISTORIAS</h2>
+      <p>Cada semana nuevos infectados, nuevos decapitaditos y el lore completo de la Horda.</p>
+    </div>
+    <div class="yt-box">
+      <div class="yt-icon">▶</div>
+      <h3>Canal Oficial de YouTube</h3>
+      <p>Suscríbete para no perderte cuándo sale el próximo muñeco 1/1 antes de que te lo ganen.</p>
+      <a href="https://youtube.com" target="_blank" class="btn btn-primary">Ir al Canal de YouTube</a>
+    </div>
+  </section>
+
+  <!-- 6. CROSSOVER: VIKINGS HEX -->
+  <section id="vikings-hex" class="section bg-dark">
+    <div class="vikings-container">
+      <div class="vikings-text">
+        <span class="badge-top">🎮 JUEGO DEL MISMO UNIVERSO</span>
+        <h2>VIKINGS HEX</h2>
+        <p>¿Ya tienes tu colección? Ahora toca <strong>defender la línea</strong>. Enfréntate a las oleadas en este juego 2D pixel-art lleno de acción y supervivencia vikinga.</p>
+        <a href="#" class="btn btn-primary">Explorar Vikings Hex</a>
+      </div>
+      <div class="vikings-media">
+        <div class="placeholder-img vikings-img">⚔️ Captura / Banner de Vikings Hex</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>🧟 <strong>La Horda Zombie</strong> © 2026 — Hecho con mucho estambre y cero miedo al apocalipsis.</p>
+  </footer>
+
+  <!-- MODAL DEL CARRITO -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>🛒 Tu Botín Zombie</h3>
+        <button id="closeCartBtn" class="close-btn">&times;</button>
+      </div>
+      <div id="cartItems" class="cart-items">
+        <p class="empty-msg">Tu carrito está vacío. ¡Agrega un zombie antes de que se escape!</p>
+      </div>
+      <div class="cart-footer">
+        <div class="total-row">Total: <span id="cartTotal">$0</span> MXN</div>
+        <button class="btn btn-primary btn-block" onclick="checkoutWhatsApp()">Finalizar pedido por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
