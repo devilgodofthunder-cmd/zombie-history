@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>La Horda Zombie | Muñecos Únicos & Merch</title>
-  <!-- Fuentes divertidas y caricaturescas de Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
@@ -38,7 +37,9 @@
     </div>
     <div class="hero-card">
       <div class="tag-new">ÚLTIMO INFECTADO</div>
-      <div class="placeholder-img hero-img">📸 Foto del Muñeco #001</div>
+      <div class="img-box hero-img">
+        <img src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=ChuchoTaquero&backgroundColor=7ae582&eyes=dizzy" alt="Chucho el Taquero">
+      </div>
       <h3>"Chucho el Taquero"</h3>
       <p>Mordido por un taco de dudosa procedencia a las 3:00 AM.</p>
       <a href="https://youtube.com" target="_blank" class="btn-small">▶ Ver su historia</a>
@@ -52,7 +53,7 @@
       <p>Hechos a mano en estambre. Si alguien se lo lleva, no habrá otro igual jamás.</p>
     </div>
 
-    <!-- Pestañas para dividir muñecos completos y decapitaditos -->
+    <!-- Pestañas -->
     <div class="tabs">
       <button class="tab-btn active" onclick="openTab(event, 'zombies-tab')">🧟 Zombies Completos</button>
       <button class="tab-btn" onclick="openTab(event, 'decapitaditos-tab')">🪓 Los Decapitaditos (Shorts)</button>
@@ -61,10 +62,11 @@
     <!-- SUBSECCIÓN A: MUÑECOS COMPLETOS -->
     <div id="zombies-tab" class="tab-content active">
       <div class="grid">
-        <!-- Tarjeta 1: Disponible -->
         <article class="card zombie-card">
           <span class="unique-badge">ÚNICO 1/1</span>
-          <div class="placeholder-img">Foto Muñeco #01</div>
+          <div class="img-box">
+            <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=DonaPelos&backgroundColor=d8f3dc&skinColor=614b4b&top=curvy" alt="Doña Pelos Infectada">
+          </div>
           <h3>Doña Pelos Infectada</h3>
           <p class="lore">Causa: Demasiado café recalentado y un rayo gamma.</p>
           <div class="price">$450 MXN</div>
@@ -74,10 +76,11 @@
           </div>
         </article>
 
-        <!-- Tarjeta 2: Disponible -->
         <article class="card zombie-card">
           <span class="unique-badge">ÚNICO 1/1</span>
-          <div class="placeholder-img">Foto Muñeco #02</div>
+          <div class="img-box">
+            <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=ElGodinez&backgroundColor=b7e4c7&clothing=blazerAndShirt" alt="El Godínez Sin Descanso">
+          </div>
           <h3>El Godínez Sin Descanso</h3>
           <p class="lore">Causa: Una junta que pudo ser un correo.</p>
           <div class="price">$450 MXN</div>
@@ -87,10 +90,11 @@
           </div>
         </article>
 
-        <!-- Tarjeta 3: Ejemplo VENDIDO (FOMO) -->
         <article class="card zombie-card sold-out">
           <span class="sold-stamp">ADOPTADO</span>
-          <div class="placeholder-img">Foto Muñeco #03</div>
+          <div class="img-box">
+            <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=BetoMetalero&backgroundColor=95d5b2&top=shaggyMullet" alt="Beto el Metalero">
+          </div>
           <h3>Beto el Metalero</h3>
           <p class="lore">Causa: Se quedó dormido en un mosh pit radiactivo.</p>
           <div class="price">$450 MXN</div>
@@ -107,7 +111,9 @@
       <div class="grid shorts-grid">
         <article class="card short-card">
           <span class="unique-badge">SHORT #01</span>
-          <div class="placeholder-img short-img">Vertical 9:16<br>Decapitadito 1</div>
+          <div class="img-box short-img">
+            <img src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=PepeDistraido&backgroundColor=ffccd5&eyes=robocop" alt="Pepe El Distraído">
+          </div>
           <h3>Pepe "El Distraído"</h3>
           <p class="lore">Murió viendo el celular mientras cruzaba la zona zombie.</p>
           <div class="price">$180 MXN</div>
@@ -119,7 +125,9 @@
 
         <article class="card short-card">
           <span class="unique-badge">SHORT #02</span>
-          <div class="placeholder-img short-img">Vertical 9:16<br>Decapitadito 2</div>
+          <div class="img-box short-img">
+            <img src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=LaloCurioso&backgroundColor=ffe5ec&eyes=roundFrame01" alt="Lalo El Curioso">
+          </div>
           <h3>Lalo "El Curioso"</h3>
           <p class="lore">Abrió la puerta que decía: "NO ABRIR, HAY ZOMBIES".</p>
           <div class="price">$180 MXN</div>
@@ -128,6 +136,20 @@
             <a href="https://youtube.com/shorts" target="_blank" class="btn btn-yt btn-block">▶ Ver Short</a>
           </div>
         </article>
+      </div>
+    </div>
+
+    <!-- NUEVO APARTADO: PORTA LÁPICES CRÁNEO ZOMBIE -->
+    <div class="featured-craft">
+      <div class="craft-img-box">
+        <img src="https://api.dicebear.com/9.x/bottts-neutral/svg?seed=CraneoZombie&backgroundColor=ffd166&mouth=bite" alt="Porta Lápices Cráneo Zombie">
+      </div>
+      <div class="craft-info">
+        <span class="badge-top">💀 ACCESORIO DE ESCRITORIO ARTESANAL</span>
+        <h3>Porta Lápices / Plumas — Cráneo Zombie</h3>
+        <p class="lore">¡Dale vida (o no-vida) a tu escritorio! Pieza artesanal con forma de cráneo zombie ideal para organizar tus lápices, plumas, plumones o brochas. Pintado a mano con acabado colorido y resistente.</p>
+        <div class="price">$350 MXN</div>
+        <button class="btn btn-primary" onclick="addToCart('Porta Lápices Cráneo Zombie', 350)">¡Agregar al carrito!</button>
       </div>
     </div>
 
@@ -149,7 +171,9 @@
     </div>
     <div class="grid">
       <article class="card">
-        <div class="placeholder-img">Foto Playera</div>
+        <div class="img-box">
+          <img src="https://api.dicebear.com/9.x/shapes/svg?seed=PlayeraZombie&backgroundColor=7ae582" alt="Playera Sobreviví a la Horda">
+        </div>
         <h3>Playera "Sobreviví a la Horda"</h3>
         <p class="lore">Algodón suave, estampado colorido.</p>
         <div class="price">$320 MXN</div>
@@ -157,7 +181,9 @@
       </article>
 
       <article class="card">
-        <div class="placeholder-img">Foto Taza</div>
+        <div class="img-box">
+          <img src="https://api.dicebear.com/9.x/shapes/svg?seed=TazaZombie&backgroundColor=ff5d8f" alt="Taza Café para Revivir">
+        </div>
         <h3>Taza "Café para Revivir"</h3>
         <p class="lore">Cerámica 11 oz, ideal para zombies mañaneros.</p>
         <div class="price">$190 MXN</div>
@@ -165,7 +191,9 @@
       </article>
 
       <article class="card">
-        <div class="placeholder-img">Foto Termo</div>
+        <div class="img-box">
+          <img src="https://api.dicebear.com/9.x/shapes/svg?seed=TermoZombie&backgroundColor=7b2cbf" alt="Termo Zona Segura">
+        </div>
         <h3>Termo Térmico "Zona Segura"</h3>
         <p class="lore">Mantiene tu bebida fría mientras corres.</p>
         <div class="price">$290 MXN</div>
@@ -198,7 +226,9 @@
         <a href="#" class="btn btn-primary">Explorar Vikings Hex</a>
       </div>
       <div class="vikings-media">
-        <div class="placeholder-img vikings-img">⚔️ Captura / Banner de Vikings Hex</div>
+        <div class="img-box vikings-img">
+          <img src="https://api.dicebear.com/9.x/pixel-art/svg?seed=VikingsHex&backgroundColor=1a1a2e" alt="Vikings Hex Pixel Art">
+        </div>
       </div>
     </div>
   </section>
